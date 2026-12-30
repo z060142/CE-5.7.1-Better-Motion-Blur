@@ -1,4 +1,4 @@
-# Better Motion Blur
+# Better Motion Blur for CRYENGINE 5.7.1
 
 A second motion blur filter for CRYENGINE 5.7.1 LTS, beside the stock one. It is off until `r_MotionBlurMethod 1` is set, and the stock filter is untouched.
 
